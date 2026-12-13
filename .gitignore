@@ -4,6 +4,8 @@
 !/.gitignore
 !/README.md
 !/index.html
+!/robots.txt
+!/sitemap.xml
 !/css/styles.css
 !/css/responsive.css
 !/js/main.js
