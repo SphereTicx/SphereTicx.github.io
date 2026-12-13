@@ -1,6 +1,6 @@
 # SphereTicx
 
-[Visita la web oficial de SphereTicx](https://spherticx.github.io/)
+[Visita la web oficial de SphereTicx](https://sphereticx-co.github.io/)
 
 SphereTicx desarrolla soluciones tecnológicas para tareas cotidianas y negocios. Apoya el código abierto y recoge sugerencias de su comunidad.
 
