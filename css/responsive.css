@@ -1,0 +1,25 @@
+@media (max-width: 900px) {
+  .primary-nav { display:none; }
+  .mobile-nav { display:block; }
+  .mobile-nav summary { display:grid; align-content:center; gap:6px; width:44px; height:44px; justify-content:center; }
+  .mobile-nav summary span:not(.visually-hidden) { width:25px; height:2px; background:var(--forest); }
+  .mobile-nav nav { position:absolute; inset:100% 0 auto; background:var(--mist); padding:0 var(--gutter) 1rem; }
+  .mobile-nav a { display:block; padding:.85rem 0; text-decoration:none; border-top:1px solid #cadbd5; font-weight:700; }
+  .actions { gap:1rem; font-size:.9rem; }
+  .hero { padding-block:4rem; }
+}
+@media (max-width: 760px) {
+  .brand { width:138px; }
+  .hero,.split { grid-template-columns:100%; gap:2rem; }
+  .hero { padding-block:3.5rem 1rem; background:radial-gradient(ellipse at 52% 76%,#204e40,transparent 54%),var(--carbon); }
+  .hero img { max-width:410px; justify-self:center; }
+  h1 { font-size:clamp(2.5rem,11.6vw,4.5rem); }
+  .hero p { margin:1.25rem 0; }
+  .button { padding-inline:1rem; }
+  #comunidad img { order:2; }
+  footer nav { gap:1rem; }
+}
+@media (max-width: 460px) {
+  .screens label { font-size: .86rem; padding-inline: .4rem; }
+  .github { width: 100%; justify-content: center; font-size: .93rem; }
+}

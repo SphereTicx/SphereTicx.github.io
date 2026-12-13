@@ -1,0 +1,22 @@
+# Solo se distribuyen los archivos de producci?n y sus avisos.
+*
+!*/
+!/.gitignore
+!/README.md
+!/index.html
+!/css/styles.css
+!/css/responsive.css
+!/js/main.js
+!/assets/fonts/OFL.txt
+!/assets/fonts/manrope-latin.woff2
+!/assets/fonts/manrope-latin-ext.woff2
+!/assets/icons/LICENSE-octicons.txt
+!/assets/icons/mark-github-16.svg
+!/assets/image/Imagotipo-horizontal-web.webp
+!/assets/image/Isotipo-web.webp
+!/assets/images/hero/esfera.svg
+!/assets/images/products/miusicx-biblioteca.webp
+!/assets/images/products/miusicx-listas.webp
+!/assets/images/products/miusicx-reproductor.webp
+!/assets/images/services/desarrollo-web-responsive.webp
+!/assets/images/community/comunidad-open-source.webp
